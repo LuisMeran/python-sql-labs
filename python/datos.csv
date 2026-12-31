@@ -1,0 +1,7 @@
+equipo,parche,prioridad,estado
+LAB-01,P01,critica,pendiente
+LAB-01,P02,normal,pendiente
+LAB-02,P01,critica,aplicado
+LAB-02,P02,normal,pendiente
+LAB-03,P01,critica,aplicado
+LAB-03,P02,normal,aplicado
